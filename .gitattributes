@@ -1,0 +1,7 @@
+
+vendor/**        linguist-vendored
+vendor/bundle/** linguist-vendored
+node_modules/**  linguist-vendored
+android/**       linguist-vendored
+ios/Pods/**      linguist-vendored
+
